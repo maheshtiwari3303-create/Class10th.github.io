@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quantum Quest Academy - Futuristic Learning Hub for Class 10</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Orbitron', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #0a0a0a, #1a1a2e, #16213e);
+            color: #ffffff;
+            overflow-x: hidden;
+            animation: backgroundShift 10s infinite alternate;
+        }
+        @keyframes backgroundShift {
+            0% { background-position: 0% 50%; }
+            100% { background-position: 100% 50%; }
+        }
+        header {
+            background: rgba(0, 0, 0, 0.9);
+            padding: 20px;
+            text-align: center;
+            border-bottom: 3px solid #00ffff;
+            box-shadow: 0 0 30px #00ffff;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        header h1 {
+            font-size: 3em;
+            color: #00ffff;
+            text-shadow: 0 0 20px #00ffff, 0 0 40px #00ffff;
+            margin: 0;
+        }
+        nav {
+            margin-top: 15px;
+        }
+        nav a {
+            color: #ffffff;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: all 0.3s;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+        nav a:hover {
+            color: #ff00ff;
+            background: rgba(255, 0, 255, 0.2);
+            text-shadow: 0 0 10px #ff00ff;
+            transform: scale(1.1);
+        }
+        .hero {
+            padding: 60px 20px;
+            text-align: center;
+            background: url('https://via.placeholder.com/1920x600/000000/00ffff?text=Quantum+Multiverse+Adventure') no-repeat center/cover;
+            height: 500px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 255, 255, 0.1);
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { opacity: 0.5; }
+            100% { opacity: 1; }
+        }
+        .hero h2 {
+            font-size: 2.5em;
+            color: #ff00ff;
+            text-shadow: 0 0 20px #ff00ff;
+            z-index: 1;
+        }
+        .hero p {
+            font-size: 1.3em;
+            max-width: 700px;
+            z-index: 1;
+        }
+        .hero button {
+            background: #00ffff;
+            color: #000;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s;
+            z-index: 1;
+            margin-top: 20px;
+        }
+        .hero button:hover {
+            background: #ff00ff;
+            box-shadow: 0 0 20px #ff00ff;
+            transform: translateY(-5px);
+        }
+        section {
+            padding: 50px 20px;
+            margin: 30px auto;
+            max-width: 1200px;
+        }
+        .section-title {
+            font-size: 2.2em;
+            color: #00ffff;
+            text-align: center;
+            margin-bottom: 30px;
+            text-shadow: 0 0 15px #00ffff;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            border: 2px solid #00ffff;
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            transition: all 0.3s;
+            backdrop-filter: blur(10px);
+        }
+        .card:hover {
+            transform: translateY(-10px) rotate(1deg);
+            box-shadow: 0 0 30px #00ffff;
+        }
+        .card h3 {
+            color: #ff00ff;
+        }
+        .card a, .card button {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            background: #00ffff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .card a:hover, .card button:hover {
+            background: #ff00ff;
+            box-shadow: 0 0 10px #ff00ff;
+        }
+        .questions-list {
+            max-height: 400px;
+            overflow-y: scroll;
+            background: rgba(0, 0, 0, 0.5);
+            border: 1px solid #00ffff;
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+        .question {
+            margin-bottom: 15px;
+            padding: 10px;
+            border-bottom: 1px solid #ff00ff;
+        }
+        .question strong {
+            color: #00ffff;
+        }
+        footer {
+            background: rgba(0, 0, 0, 0.9);
+            text-align: center;
+            padding: 20px;
+            border-top: 3px solid #ff00ff;
+            box-shadow: 0 0 20px #ff00ff;
+        }
+        footer p {
+            margin: 0;
+            color: #cccccc;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Quantum Quest Academy</h1>
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#subjects">Subjects</a>
+            <a href="#exam-prep">Exam Prep</a>
+            <a href="#tools">Tools</a>
+            <a href="#community">Community</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="dashboard">
+        <h2>Welcome to the Quantum Multiverse</h2>
+        <p>Embark on epic quests to master Class 10 subjects! Solve PYQs, explore board papers, and conquer the 150 most important questions. Powered by AI, VR, and blockchain for a futuristic learning experience.</p>
+        <button onclick="alert('Start Your Quest!')">Begin Adventure</button>
+    </section>
+
+    <section id="subjects">
+        <h2 class="section-title">Subject Modules</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Mathematics</h3>
+                <p>Algebra, Geometry, Trigonometry, and more in quantum simulations.</p>
+                <a href="#math-quests">Explore Quests</a>
+            </div>
+            <div class="card">
+                <h3>Science</h3>
+                <p>Physics, Chemistry, Biology with VR labs.</p>
+                <a href="#science-quests">Dive In</a>
+            </div>
+            <div class="card">
+                <h3>Social Science</h3>
+                <p>History, Geography, Civics, Economics in time-travel mode.</p>
+                <a href="#social-quests">Time Travel</a>
+            </div>
+            <div class="card">
+                <h3>Languages</h3>
+                <p>English, Hindi, and more with AI translation.</p>
+                <a href="#lang-quests">Learn Now</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="exam-prep">
+        <h2 class="section-title">Exam Prep Arsenal</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>PYQs (Previous Year Questions)</h3>
+                <p>Searchable database of CBSE/ICSE PYQs from 2015-2023 with solutions.</p>
+                <a href="https://www.cbse.gov.in/" target="_blank">Access PYQs</a>
+            </div>
+            <div class="card">
+                <h3>Previous Year Board Papers</h3>
+                <p>Full PDFs of board exams with marking schemes.</p>
+                <
